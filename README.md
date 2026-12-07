@@ -2,6 +2,10 @@
 
 # Laravel Go SSRF Guard
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-ssrf-guard?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-ssrf-guard/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-ssrf-guard/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-ssrf-guard/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-ssrf-guard?style=flat-square)](LICENSE.md)
+
 Fetch user-supplied URLs safely in [Laravel for Go](https://go.laravel.com):
 
 - only public addresses: private, loopback, link-local, CGNAT, cloud metadata, multicast, documentation and every IPv6 form that wraps an IPv4 address are refused;
